@@ -1,0 +1,188 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "noslopui",
+  "homepage": "https://noslopui.com",
+  "items": [
+    {
+      "name": "liquid-glass-lens",
+      "type": "registry:component",
+      "title": "Liquid Glass Lens",
+      "description": "A pane of thick glass you can drag across the page: it magnifies what's under it and bends it hard at the rim, the way a real lens compresses the world toward its edge, with a bright specular lip on top. The scene behind is cloned into the lens and run through an SVG displacement map generated for the lens's shape, so it refracts in every modern browser, not just Chromium. No libraries; refraction, magnification, frost and colours are tweakable.",
+      "files": [
+        {
+          "path": "components/liquid-glass-lens.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/liquid-glass-lens.tsx"
+        }
+      ],
+      "docs": "Glass only reads when there's something with edges and colour behind it: bold type, shapes, a photo. Use it as one playful object on a hero or a product page about clarity, vision or optics, or as a magnifier over a dense diagram. Don't turn every card into glass: the effect is the bend at the rim, and a page of frosted panels is the 2021 look, not this. Swap the scene for your own content; the lens clones whatever is in it."
+    },
+    {
+      "name": "tilt-glare-card",
+      "type": "registry:component",
+      "title": "Tilt Glare Card",
+      "description": "A member pass that tilts toward the pointer like a card held in the hand: a specular glare slides across its face, and the logo, number and holder's name sit at different depths so they separate as it turns, then it springs back flat. CSS 3D transforms on a small spring, no libraries; tilt, glare, depth and colours are tweakable.",
+      "files": [
+        {
+          "path": "components/tilt-glare-card.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/tilt-glare-card.tsx"
+        }
+      ],
+      "docs": "For the one object a page is selling: a membership, a pass, a gift card, a product tile on its own stage. Not for every card in a grid, where a dozen tilting tiles is a funhouse. Keep the tilt under about 18 degrees for text that has to stay readable, take the card surface and accent from your system, and leave the card plenty of space."
+    },
+    {
+      "name": "direction-fill-buttons",
+      "type": "registry:component",
+      "title": "Fill-From-Entry Buttons",
+      "description": "Buttons whose hover fill grows as a circle from the exact point the pointer came in and drains toward the point it left, with the label swapping colour as the fill passes under it. Interrupting mid-fill picks up from the current size, and keyboard focus fills from the centre. Web Animations API, no libraries; duration and colours are tweakable.",
+      "files": [
+        {
+          "path": "components/direction-fill-buttons.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/direction-fill-buttons.tsx"
+        }
+      ],
+      "docs": "Suits large, deliberate targets: a menu overlay's links, a footer's big contact rows, a short stack of next steps. On small inline buttons the effect is too quick to read and just looks like a colour change. Use your accent as the fill and check the label's contrast on both the filled and unfilled state."
+    },
+    {
+      "name": "mesh-gradient-shader-background",
+      "type": "registry:component",
+      "title": "Mesh Gradient",
+      "description": "Four colour fields drifting through each other on a domain-warped plane, with the pointer pushing a soft current through them. One fragment shader in raw WebGL, no libraries; all four colours, the drift speed and the warp are tweakable, and it renders at reduced resolution because a gradient this soft doesn't need more.",
+      "files": [
+        {
+          "path": "components/mesh-gradient-shader-background.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/mesh-gradient-shader-background.tsx"
+        }
+      ],
+      "docs": "A backdrop for one hero or one closing section, never both. Map base and shade to your darkest surfaces and glow and accent to your brand colours; the stock purple-to-pink is exactly what this is meant to replace. Check the headline's contrast against both the brightest and the darkest part of the drift, and keep the speed low enough that it reads as weather, not animation."
+    },
+    {
+      "name": "flow-field-lines-background",
+      "type": "registry:component",
+      "title": "Flow Field",
+      "description": "Thousands of short strokes riding a slowly turning noise field, each leaving a thin fading trail like iron filings or wind on a weather map, with a few strokes in an accent colour. The pointer opens a vortex the strokes swirl around before the field takes them back. Canvas 2D, no libraries; density, speed, trail length and all three colours are tweakable.",
+      "files": [
+        {
+          "path": "components/flow-field-lines-background.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/flow-field-lines-background.tsx"
+        }
+      ],
+      "docs": "Suits products about movement or data in motion (logistics, weather, energy, markets), behind a hero or a single statement. Put text on a solid band, not straight over the strokes, and keep the accent to the brand colour so only a few lines carry it. Lower the density on small screens if the field reads as noise rather than flow."
+    },
+    {
+      "name": "spotlight-ai-cta",
+      "type": "registry:component",
+      "title": "Spotlight Call to Action",
+      "description": "Centred headline, one supporting line and one button on near-black under a single hard-edged stage light, with a pool of light on the floor where the button stands. The beam swings in once, then leans slightly towards the pointer, and holds still with reduced motion.",
+      "files": [
+        {
+          "path": "components/spotlight-ai-cta.tsx",
+          "type": "registry:component",
+          "target": "components/noslop/spotlight-ai-cta.tsx"
+        }
+      ]
+    },
+    {
+      "name": "graphite",
+      "type": "registry:theme",
+      "title": "Graphite",
+      "description": "A dark, dense system for developer tools — API docs, dashboards, consoles. Tight spacing, mono for anything literal, and colour reserved for state rather than decoration.",
+      "cssVars": {
+        "theme": {
+          "font-sans": "\"Inter Variable\", \"Inter\", ui-sans-serif, system-ui, sans-serif",
+          "font-heading": "\"Inter Variable\", \"Inter\", ui-sans-serif, system-ui, sans-serif",
+          "font-mono": "\"JetBrains Mono Variable\", \"JetBrains Mono\", ui-monospace, monospace"
+        },
+        "light": {
+          "background": "#0d1117",
+          "foreground": "#e6edf3",
+          "card": "#151b23",
+          "card-foreground": "#e6edf3",
+          "popover": "#151b23",
+          "popover-foreground": "#e6edf3",
+          "primary": "#4493f8",
+          "primary-foreground": "#0d1117",
+          "secondary": "#151b23",
+          "secondary-foreground": "#e6edf3",
+          "muted": "#1f262d",
+          "muted-foreground": "#9aa7b4",
+          "accent": "#282e36",
+          "accent-foreground": "#e6edf3",
+          "destructive": "#f85149",
+          "destructive-foreground": "#0d1117",
+          "border": "#2a323d",
+          "input": "#2a323d",
+          "ring": "#4493f8",
+          "chart-1": "#4493f8",
+          "chart-2": "#8dbcf6",
+          "chart-3": "#2e5f9e",
+          "chart-4": "#9aa7b4",
+          "chart-5": "#545c66",
+          "sidebar": "#151b23",
+          "sidebar-foreground": "#e6edf3",
+          "sidebar-primary": "#4493f8",
+          "sidebar-primary-foreground": "#0d1117",
+          "sidebar-accent": "#282e36",
+          "sidebar-accent-foreground": "#e6edf3",
+          "sidebar-border": "#2a323d",
+          "sidebar-ring": "#4493f8",
+          "radius": "0.469rem"
+        },
+        "dark": {
+          "background": "#0d1117",
+          "foreground": "#e6edf3",
+          "card": "#151b23",
+          "card-foreground": "#e6edf3",
+          "popover": "#151b23",
+          "popover-foreground": "#e6edf3",
+          "primary": "#4493f8",
+          "primary-foreground": "#0d1117",
+          "secondary": "#151b23",
+          "secondary-foreground": "#e6edf3",
+          "muted": "#1f262d",
+          "muted-foreground": "#9aa7b4",
+          "accent": "#282e36",
+          "accent-foreground": "#e6edf3",
+          "destructive": "#f85149",
+          "destructive-foreground": "#0d1117",
+          "border": "#2a323d",
+          "input": "#2a323d",
+          "ring": "#4493f8",
+          "chart-1": "#4493f8",
+          "chart-2": "#8dbcf6",
+          "chart-3": "#2e5f9e",
+          "chart-4": "#9aa7b4",
+          "chart-5": "#545c66",
+          "sidebar": "#151b23",
+          "sidebar-foreground": "#e6edf3",
+          "sidebar-primary": "#4493f8",
+          "sidebar-primary-foreground": "#0d1117",
+          "sidebar-accent": "#282e36",
+          "sidebar-accent-foreground": "#e6edf3",
+          "sidebar-border": "#2a323d",
+          "sidebar-ring": "#4493f8"
+        }
+      },
+      "dependencies": [
+        "@fontsource-variable/inter",
+        "@fontsource-variable/jetbrains-mono"
+      ],
+      "css": {
+        "@import \"@fontsource-variable/inter\"": {},
+        "@import \"@fontsource-variable/jetbrains-mono\"": {}
+      },
+      "files": [
+        {
+          "path": "design-systems/graphite/DESIGN.md",
+          "type": "registry:file",
+          "target": "~/DESIGN.md"
+        }
+      ],
+      "docs": "Your colours, corners and fonts are set. DESIGN.md in your project root holds the rules: ask your agent to read it before it builds a screen."
+    }
+  ]
+}
